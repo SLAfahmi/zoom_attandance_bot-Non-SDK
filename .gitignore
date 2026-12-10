@@ -1,0 +1,9 @@
+.env
+venv/
+__pycache__/
+logs/*.log
+logs/*.png
+
+# Data peserta asli (jangan di-commit)
+data/*.csv
+!data/students.example.csv
